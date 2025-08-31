@@ -1,0 +1,83 @@
+﻿<!DOCTYPE html>
+<section class="hero">
+    <h1>Esnek Fiyatlandırma</h1>
+    <p>Aylık başla, yıllıkta tasarruf et. Toggle ile fiyatları anında karşılaştır.</p>
+
+
+    <div class="billing" aria-live="polite">
+        <span id="lblMonthly" class="lbl active">Aylık</span>
+        <label class="switch">
+            <input id="billing" type="checkbox" aria-label="Faturalandırma: Aylık/Yıllık">
+            <span class="slider"></span>
+        </label>
+        <span id="lblYearly" class="lbl">Yıllık <small class="save">%20 tasarruf</small></span>
+    </div>
+</section>
+
+
+<section class="grid">
+    <!-- Starter -->
+    <article class="plan">
+        <header>
+            <h3>Starter</h3>
+            <div class="price" data-monthly="149" data-yearly="1490">
+                <span class="currency">₺</span><span class="amount">149</span><span class="period">/ay</span>
+            </div>
+        </header>
+        <ul class="features">
+            <li>Temel özellikler</li>
+            <li>1 proje</li>
+            <li>E‑posta desteği</li>
+            <li>Topluluk erişimi</li>
+        </ul>
+        <button class="btn">Başla</button>
+    </article>
+
+
+    <!-- Pro (Popüler) -->
+    <article class="plan popular" aria-label="Popüler plan">
+        <div class="badge">Popüler</div>
+        <header>
+            <h3>Pro</h3>
+            <div class="price" data-monthly="299" data-yearly="2990">
+                <span class="currency">₺</span><span class="amount">299</span><span class="period">/ay</span>
+            </div>
+        </header>
+        <ul class="features">
+            <li>Tüm Starter + ekstra</li>
+            <li>10 proje</li>
+            <li>Öncelikli destek</li>
+            <li>Gelişmiş analitik</li>
+        </ul>
+        <button class="btn">Satın Al</button>
+    </article>
+
+
+    <!-- Team -->
+    <article class="plan">
+        <header>
+            <h3>Team</h3>
+            <div class="price" data-monthly="599" data-yearly="5990">
+                <span class="currency">₺</span><span class="amount">599</span><span class="period">/ay</span>
+            </div>
+        </header>
+        <ul class="features">
+            <li>Sınırsız proje</li>
+            <li>Takım üyeleri (5 dâhil)</li>
+            <li>Özel müşteri temsilcisi</li>
+            <li>SSO & Güvenlik eklentileri</li>
+        </ul>
+        <button class="btn">Takımla Başla</button>
+    </article>
+</section>
+</main>
+
+
+<footer class="container footer">
+    <small>© 2025 Frontend30 • Day‑03</small>
+</footer>
+
+
+<script src="/app.js"></script>
+</body>
+</html>
